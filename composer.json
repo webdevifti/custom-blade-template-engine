@@ -1,0 +1,17 @@
+{
+  "name": "eftekhar/fireblade",
+  "description": "A Blade-like Template Engine",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "FireBlade\\": "src/"
+    },
+    "files": [
+      "helpers/functions.php"
+    ]
+  },
+  "require": {
+    "php": "^8.2"
+  }
+}
